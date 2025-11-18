@@ -1,0 +1,21 @@
+# Build results
+bin/
+obj/
+
+# User-specific
+*.user
+*.suo
+*.userprefs
+*.csproj.user
+
+# Logs
+*.log
+
+# VS / Rider / VSCode
+.vs/
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

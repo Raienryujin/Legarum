@@ -1,0 +1,6 @@
+@Legarum.Api_HostAddress = http://localhost:5262
+
+GET {{Legarum.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
