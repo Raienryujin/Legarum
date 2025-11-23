@@ -1,3 +1,4 @@
+using Legarum.Application.AI;
 using Legarum.Application.Interfaces;
 using Legarum.Infrastructure.Persistence;
 using Legarum.Infrastructure.Repositories;
@@ -24,6 +25,9 @@ public static class ServiceCollectionExtensions
         // Add storage and text extraction services
         services.AddScoped<IDocumentStorage, LocalFileStorage>();
         services.AddScoped<ITextExtractionService, StubTextExtractionService>();
+        
+        // Add AI client
+        services.AddScoped<IAiClient, DummyAiClient>();
         
         return services;
     }
